@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "142438337982",
+    "project_id": "autocarehub-96cb5",
+    "storage_bucket": "autocarehub-96cb5.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:142438337982:android:9909e58b82fb352e853def",
+        "android_client_info": {
+          "package_name": "com.example.autocarehub"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyC5FmvtyN28KMVXRQnW150RuZqqRjqEO-o"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
